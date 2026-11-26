@@ -1,0 +1,10 @@
+# KiCad temp/lock files
+~*.lck
+*.kicad_prl
+*-backups/
+*.bak
+_autosave-*
+fp-info-cache
+
+# VS Code Local History extension
+.history/
